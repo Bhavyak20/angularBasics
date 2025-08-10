@@ -1,0 +1,53 @@
+<p>thirdlevel works!</p>
+
+<!-- {{isChecked}} -->
+<br>
+
+<!-- 
+<input type="checkbox" [(ngModel)]="isChecked">
+<div *ngIf="isChecked"> This is ngIf dirrective, only can see in DOM, if the ngIf is true</div>  -->
+
+
+<!--LocalRefernce-->
+<p #myname>How are you doing?</p>
+
+<button (click)="Introduction(myname)">ClickMe</button>
+<span>{{answer}}</span>
+
+<br>
+<!--ng-templeted-->
+<ng-template>>Hi, what is your name</ng-template>
+
+{{isChecked}}
+<br>
+<input type="checkbox" [(ngModel)]="isChecked">
+<div *ngIf="isChecked; else feedback">Hello what is your id</div>
+
+<ng-template #feedback>
+    Hi, I can't show my Id?
+</ng-template>
+
+<!--ngFor Directive-->
+<ul>
+    <!--written in normal html was-->
+    <li>hi</li>
+    <li>hello</li>   
+    <li>hola</li>
+</ul>
+
+<ul>
+    <!--applied angular means ngFor-->
+    <li *ngFor="let item of data;let ind = index">
+    <!--Saying hello in different ways {{item}} <!--either using strininterpolation-->
+     <br>
+   {{ind}}: <input type="text" [ngModel]="item"><!--or using input tag-->
+ </li>
+</ul> 
+
+<input [(ngModel)]="defaultvalue" type="text"> <!--enable this line and in webpage whenever we change value the data will also change-->
+<select [(ngModel)]="defaultvalue">
+    <option *ngFor="let item of data;let ind=index" 
+    [value]="ind">
+        {{item}}
+    </option>
+</select> 

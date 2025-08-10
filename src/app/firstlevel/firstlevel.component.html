@@ -1,0 +1,82 @@
+<p>firstlevel works!</p>
+
+
+<!-- <testcomp></testcomp> -->
+
+<!--<test-two></test-two> -->
+
+<h1>Angular Course starting from today</h1>
+<div>
+    <p>First concept Component.<br>
+        <span>Topics are:</span></p>
+        <ol>
+         <li>String interpolation</li>
+         <ul>
+            <li>
+               <p>String interpolation is a way to bid data from your component TS to yout HTML file</p>
+            </li>
+         </ul>
+         <li>Property Binding</li>
+        </ol>
+</div>
+<!-- <p style="color: purple; font-style: normal; font-size: x-large;">{{name}}<br>
+   {{details()}}
+  
+</p>
+ <input type="text" value="EnterYourNamePlease">  "job('DXC')"-->
+ <!-- <input type="checkbox" [value]="name">
+ 
+ <button (click)="buttonfunction()"> Clickme</button>
+ <button (mouseover)="hoveringfunction()"> hovering</button>
+ <br>
+ <input type="text" (keyup)="evenfunction($event)"> -->
+
+ <div>
+   <h2>String interpolation</h2>
+   <p>Writing string interpolation we use double flower brackets.<br>
+   {{name}} is Learning Angular  <!--Applied string Interpolation-->
+
+</p>
+
+
+<h2>PropertyBinding</h2>
+<input type="text" value="Enter Course Name"> <!--This is not property Binding just a hardcoded value --> 
+<p>CourseName:<input type="text" [value]="Course"> <br>  <!--This is property Binding--><br>
+<input type="checkbox" [checked]="isChecked">  <!--This is property Binding--><br>
+
+
+<!-- <label> Your sweetName:<input type="text" [ngModel]="name" ></label> -->
+
+
+<h2>EventBinding</h2><!--This is Event Binding-->
+<button (click)="buttonfunction()"> Click Me</button>
+<button (mouseover)="mouseOverfunction()">Hover on Me</button>
+<button (mouseout) ="mouseoutFunction()">Cameout</button>
+<br>
+
+<input type="text" [value]="Course" (click)="buttonfunction()"><!--Both property binding and event binding-->
+
+
+<h2>$EventBinding</h2>
+<p>$event binding is used to trace the event, it means we will see which key we pressed or value or expression given in eventobject  </p>
+<input type="text" (keyup)="StudentName($event)" placeholder="Please enter your Name">
+
+<br>
+<!--ngModel-->
+<input type="text" [ngModel]="CourseName"><!--just ngmodel in Property Binding-->
+<br>
+<input type="checkbox" [ngModel]="isChecked"> <!--just ngmodel in Property Binding-->
+
+<!-- ngModelChange :used  ngModelChange to know whenever the element changes-->
+<input type="text" [(ngModel)]="name" (ngModelChange)="modelChange($event)">
+<input type="checkbox" [(ngModel)]="isChecked" (ngModelChange)="modelChange($event)">
+
+Value name is:<span>{{name}}</span>
+<!--TwoWay Binding [()]-->
+<input type="text" [(ngModel)]="Topic"> <br>
+Value is:<span>{{Topic}}</span><br>
+<textarea [value]="Topic"></textarea>
+<br>
+
+
+ </div>

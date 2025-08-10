@@ -1,0 +1,23 @@
+h1{
+    background-color: blueviolet; 
+    font-size: larger;
+    text-align: center;
+    padding: 20px;
+    margin: 40px;
+}
+p{
+    font-style:italic;
+    font-size: medium;
+}
+
+span{
+    color: red;
+    font-weight: bolder;
+    font-size: medium;
+}
+h2{
+    color: blue;
+    font-weight: bold;
+    font-size: medium;
+    background-color: bisque;
+}

@@ -1,0 +1,35 @@
+<!-- <p>secondlevel works!</p> -->
+<div style="background-color: plum; text-align: center; font-size: larger;" >Second level .normal text given in html</div>
+
+<div [ngStyle]="{
+    'background-color':divColor,
+    'font-size':divfontSize,
+    'font-weight':divFontWeight,
+    'text-align':divtextAlign,
+    'font-style':divfontStyle,
+    'color':divfontColor,
+}" (mouseover)="chaneTextColor()"
+   (mouseout)="previousColor()" >{{divtext}} 
+</div> 
+
+<!--Below code is ngClass we write class in css with . will apply styles teher and bind for elements in html like below-->
+<div [ngClass]="'para'">
+    <h1>
+{{ngclassdefinition}}
+</h1>
+</div>
+
+<button (click)="changestatus()">ClickMe to Change colour below</button>
+<div [ngClass]="isStatus == true ? 'para':'para1'">{{ngclassdefinition}}</div>
+
+
+
+<!-- <input type="text" [ngModel]="divtext" [ngStyle]="{
+    'background-color':divColor,
+    'font-size':divfontSize,
+    'font-weight':divFontWeight,
+    'text-align':divtextAlign,
+    'font-style':divfontStyle,
+    'color':divfontColor,
+}" (mouseover)="chaneTextColor()"
+   (mouseout)="changeBackColor()" > -->

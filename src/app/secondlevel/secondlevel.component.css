@@ -1,0 +1,13 @@
+.para{
+    background-color:green;
+    font-style: italic;
+    text-align: center;
+    color:bisque;
+}
+
+.para1{
+    background-color: antiquewhite;
+    font-style: normal;
+    text-align: left;
+    color: black;
+}

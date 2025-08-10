@@ -1,0 +1,41 @@
+<div>
+     <h1>second test Angular Course</h1>
+     <p> This webpage is second test trail and it is successfull.Now we are trying below task.</p>
+     <ol>
+        <li>String Interpolation
+            <p>String interpolation will be given in <span> two flower bracs</span> from test.ts file to test.html file</p>
+        </li>
+        <li>Property Binding</li>
+        <li>Even Binding</li>
+     </ol>
+
+</div>
+<div>
+   <h1>second test CSharp Course</h1>
+   <input type="text" [value]="csharpone">
+   <br>
+   <!--<input [type]="topicOne">-->
+   <input type="checkbox" [checked]="isChecked"/> <!--Property binding-->
+   <br>
+   <!-- <input type="button" (click)="csharptwo"> -->
+
+  <select [value]="selectvalue">
+  <option value="1">Apple</option>
+  <option value="2" selected>Banana</option>
+  <option value="3">Mango</option>
+</select>
+
+  <p>{{csharpone}} is first topic in CSharp.It will be handeled by Raj.<br>{{csharptwo}} is second topic in CSharp will be handeled by Dev.</p> <!--String Interpolation-->
+  <br>
+<button (click)="checkTopics()">Click me </button> <!--Event binding-->
+<br>
+<button (mouseover)="mouseoverTopics($event)"> mouseover me </button>
+
+<br>
+
+<input type="text"
+(keyup)="eventfunction($event,'hello')"
+[placeholder]="testvalue">
+
+
+</div>
