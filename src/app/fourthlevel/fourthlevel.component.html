@@ -1,0 +1,31 @@
+<p>fourthlevel works!</p>
+<!--viewchild-->
+<p>Viewchild used below:</p>
+<p #hi>Hello World</p>
+<input type="text" placeholder="First Name" #firstName>
+<button (click)="buttonclick()">ClickMe</button>
+<br>
+
+<p>contentchild used below :</p>
+<!--contentchild-->
+
+<!-- <ng-content></ng-content> -->
+ <!--this will show whole content in app component-->
+<ng-content select="[helloworld]"></ng-content><!--this will only show-->
+
+<p>ng-container used belowr: it will only show data, won't create dom </p>
+<ng-container *ngFor="let num of number" style="background-color: blue;">
+    {{num}}
+</ng-container>
+<p>used below using div elemnt this diff between normal element and ng-container.</p>
+<div *ngFor="let numb of number" style="background-color: red;">
+{{numb}} 
+</div>
+<p>ng-templete ..basically we can't render data in ng-template</p>
+
+<ng-template #tempref>
+    hi,this is  ng-template
+</ng-template>
+<button (click)="button()">clickmeeee</button>
+
+

@@ -8,6 +8,7 @@ import { FormsModule } from '@angular/forms';
 import { FirstlevelComponent } from './firstlevel/firstlevel.component';
 import { SecondlevelComponent } from './secondlevel/secondlevel.component';
 import { ThirdlevelComponent } from './thirdlevel/thirdlevel.component';
+import { FourthlevelComponent } from './fourthlevel/fourthlevel.component';
 
 
 
@@ -19,6 +20,8 @@ import { ThirdlevelComponent } from './thirdlevel/thirdlevel.component';
     FirstlevelComponent,
     SecondlevelComponent,
     ThirdlevelComponent,
+    FourthlevelComponent,
+   
     
   ],
   imports: [
